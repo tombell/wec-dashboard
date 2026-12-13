@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/wec-dashboard.png" alt="WEC Dashboard" width="600">
+</p>
+
 # WEC Live Dashboard
 
 Live timing dashboard for FIA World Endurance Championship sessions. The ingestor polls the public WEC timing feed, stores the latest state and recent snapshots in Redis, the API exposes that data through Fastify, and the React app renders the dashboard.
